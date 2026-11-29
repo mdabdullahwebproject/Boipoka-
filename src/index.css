@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #2b6777;
+    --brand-secondary: #c8d8e4;
+    --brand-white: #ffffff;
+    --brand-bg: #f2f2f2;
+    --brand-accent: #52ab98;
+    --text-main: #182b32;
+    --text-muted: #526870;
+  }
+
+  html {
+    font-family: 'Hind Siliguri', 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #f2f2f2;
+    color: #182b32;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-en {
+  font-family: 'Inter', 'Hind Siliguri', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom subtle scrollbars for horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
